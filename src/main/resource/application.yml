@@ -1,0 +1,4 @@
+spring:
+  main:
+  profiles:
+    active: dev
